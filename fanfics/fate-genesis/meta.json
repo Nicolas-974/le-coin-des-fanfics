@@ -15,7 +15,8 @@
     { "number": 6, "title": { "fr": "Winter Trees in the Distant View", "en": "Winter Trees in the Distant View" } },
     { "number": 7, "title": { "fr": "The Wicked Wild", "en": "The Wicked Wild" } },
     { "number": 8, "title": { "fr": "Whirlpool of Fate", "en": "Whirlpool of Fate" } },
-    { "number": 9, "title": { "fr": "Fly In The Freedom", "en": "Fly In The Freedom" } }
+    { "number": 9, "title": { "fr": "Fly In The Freedom", "en": "Fly In The Freedom" } },
+    { "number": 10, "title": { "fr": "Magi", "en": "Magi" } }
   ],
   "themes": {
     "default": 0,
